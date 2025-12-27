@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Recipes - Simple Spoon</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../style/recipe_style.css">
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-inverse">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <a class="navbar-brand" href="./home.html">Simple Spoon</a>
+        </div>
+        <ul class="nav navbar-nav">
+            <li><a href="./home.html">Home</a></li>
+            <li class="active"><a href="./recipe.html">Recipe</a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="container">
+    <h1>Our Recipes</h1>
+    <hr>
+
+    <!-- BOBA -->
+    <div class="recipe-item" data-toggle="modal" data-target="#bobaModal">
+        <img src="../img/boba.jpg" alt="Boba Tea">
+        <div class="recipe-text">
+            <h3>Boba Milk Tea</h3>
+            <p>Sweet milk tea with chewy tapioca pearls.</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- PIZZA -->
+    <div class="recipe-item" data-toggle="modal" data-target="#pizzaModal">
+        <img src="../img/pizza.jpg" alt="Pizza">
+        <div class="recipe-text">
+            <h3>Homemade Pizza</h3>
+            <p>Classic pizza with crispy crust and melted cheese.</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- FRIES -->
+    <div class="recipe-item" data-toggle="modal" data-target="#friesModal">
+        <img src="../img/fries.jpg" alt="French Fries">
+        <div class="recipe-text">
+            <h3>French Fries</h3>
+            <p>Golden crispy fries made from fresh potatoes.</p>
+        </div>
+    </div>
+    <hr>
+
+    <!-- DONUTS -->
+    <div class="recipe-item" data-toggle="modal" data-target="#donutModal">
+        <img src="../img/donut.jpg" alt="Donuts">
+        <div class="recipe-text">
+            <h3>Donuts</h3>
+            <p>Soft and fluffy donuts coated with sugar or glaze.</p>
+        </div>
+    </div>
+</div>
+
+<!-- ================= MODALS ================= -->
+<!-- DONUT MODAL -->
+<div id="donutModal" class="modal fade" role="dialog">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Donuts Recipe</h4>
+            </div>
+
+            <div class="modal-body">
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>2 cups all-purpose flour</li>
+                    <li>½ cup sugar</li>
+                    <li>1 tsp baking powder</li>
+                    <li>½ cup milk</li>
+                    <li>1 egg</li>
+                    <li>2 tbsp butter (melted)</li>
+                    <li>Oil for frying</li>
+                </ul>
+
+                <h4>Steps</h4>
+                <ol>
+                    <li>Mix flour, sugar, and baking powder in a bowl.</li>
+                    <li>Add milk, egg, and melted butter.</li>
+                    <li>Mix until a soft dough forms.</li>
+                    <li>Roll out dough and cut donut shapes.</li>
+                    <li>Heat oil to medium temperature.</li>
+                    <li>Fry donuts until golden on both sides.</li>
+                    <li>Remove and drain excess oil.</li>
+                    <li>Coat with sugar or glaze while warm.</li>
+                </ol>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- BOBA MODAL -->
+<div id="bobaModal" class="modal fade" role="dialog">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Boba Milk Tea Recipe</h4>
+            </div>
+
+            <div class="modal-body">
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>½ cup tapioca pearls</li>
+                    <li>2 cups water</li>
+                    <li>1 black tea bag</li>
+                    <li>1 cup milk</li>
+                    <li>2 tbsp sugar or syrup</li>
+                </ul>
+
+                <h4>Steps</h4>
+                <ol>
+                    <li>Boil water in a pot.</li>
+                    <li>Add tapioca pearls and cook for 20–30 minutes.</li>
+                    <li>Turn off heat and let pearls sit for 5 minutes.</li>
+                    <li>Brew black tea with hot water.</li>
+                    <li>Add sugar and milk to the tea.</li>
+                    <li>Place cooked pearls into a glass.</li>
+                    <li>Pour milk tea over the pearls and stir.</li>
+                </ol>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- PIZZA MODAL -->
+<div id="pizzaModal" class="modal fade" role="dialog">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Homemade Pizza Recipe</h4>
+            </div>
+
+            <div class="modal-body">
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>Pizza dough</li>
+                    <li>½ cup tomato sauce</li>
+                    <li>1 cup mozzarella cheese</li>
+                    <li>Your favorite toppings</li>
+                </ul>
+
+                <h4>Steps</h4>
+                <ol>
+                    <li>Preheat oven to 220°C (430°F).</li>
+                    <li>Roll out the pizza dough.</li>
+                    <li>Spread tomato sauce evenly.</li>
+                    <li>Add cheese and toppings.</li>
+                    <li>Bake for 12–15 minutes.</li>
+                    <li>Remove when crust is golden.</li>
+                    <li>Slice and serve hot.</li>
+                </ol>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- FRIES MODAL -->
+<div id="friesModal" class="modal fade" role="dialog">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">French Fries Recipe</h4>
+            </div>
+
+            <div class="modal-body">
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>3 large potatoes</li>
+                    <li>Oil for frying</li>
+                    <li>Salt</li>
+                </ul>
+
+                <h4>Steps</h4>
+                <ol>
+                    <li>Peel and cut potatoes into thin strips.</li>
+                    <li>Soak in cold water for 30 minutes.</li>
+                    <li>Heat oil to medium temperature.</li>
+                    <li>Fry potatoes for 3–4 minutes.</li>
+                    <li>Remove and let cool.</li>
+                    <li>Fry again until golden and crispy.</li>
+                    <li>Season with salt and serve.</li>
+                </ol>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

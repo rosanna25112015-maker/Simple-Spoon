@@ -1,0 +1,66 @@
+/* Reset small spacing issues */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Headings */
+h1 {
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+h2 {
+    margin-top: 25px;
+    color: #333;
+}
+
+h5 {
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #777;
+}
+
+/* Paragraphs */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+/* Buttons */
+.btn {
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+/* Section spacing */
+.container hr {
+    margin: 40px 0;
+}
+
+/* Product sections */
+.container h2 + img,
+.container h5 + img {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar branding */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Featured product highlight */
+.featured {
+    background-color: #fff3cd;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ffeeba;
+}
